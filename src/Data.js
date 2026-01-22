@@ -1,0 +1,27 @@
+export const userList=[
+    {
+        id:1,
+        name:"rishan",
+        email:"rishan@gmail.com"
+    },
+    {
+        id:2,
+        name:"farook",
+        email:"rishan@gmail.com"
+    },
+    {
+        id:3,
+        name:"binshad",
+        email:"rishan@gmail.com"
+    },
+    {
+        id:4,
+        name:"shamas",
+        email:"rishan@gmail.com"
+    },
+    {
+        id:5,
+        name:"fayis",
+        email:"rishan@gmail.com"
+    },
+]
